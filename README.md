@@ -1,27 +1,31 @@
-# 🚀 Aman Kaithwas | Senior Full Stack Developer Portfolio
+# 🚀 Aman Kaithwas | Senior Full Stack Engineer Portfolio
 
-A crisp, high-contrast, executive single-page portfolio website for **Aman Kaithwas**, Senior Full Stack Developer with 5+ years of experience. Built in clean light mode and optimized for zero-config hosting on **GitHub Pages** and direct integration with your **LinkedIn profile**.
+A crisp, high-contrast, executive single-page portfolio website for **Aman Kaithwas**, Senior Full Stack Engineer with 5+ years of experience. Built in clean light mode and optimized for zero-config hosting on **GitHub Pages** and direct integration with your **LinkedIn profile**.
 
 ---
 
 ## 📋 Information Included (Derived directly from `resume.pdf`)
 
 - **Name**: Aman Kaithwas
-- **Role**: Senior Full Stack Developer (5+ Years Experience)
-- **Company**: Cyber Infrastructure (P) Ltd, Indore
+- **Role**: Senior Full Stack Engineer (5+ Years Experience)
+- **Experience**:
+  - **Senior Full Stack Engineer** – Cyber Infrastructure (P) Ltd, Indore (`Jun 2024 – Present`)
+  - **Software Developer** – Cyber Infrastructure (P) Ltd, Indore (`Jun 2021 – 2024`)
 - **Contact Info**:
   - 📧 Email: `amankaithwas57113@gmail.com`
   - 📞 Phone: `+91 7869215831` (Indore, India)
   - 🔗 LinkedIn: `linkedin.com/in/aman-kaithwas-874b16163`
   - 🐙 GitHub: `github.com/amankaithwas`
-- **Featured Experience & Projects**:
-  1. **StreamVault** | Video Streaming & Microservices Platform (Express.js, BullMQ, Redis, FFmpeg, HLS, OpenAI Whisper, Socket.IO, Stripe)
-  2. **Master Admin Portal** | Centralized Multi-Domain Management Platform (Node.js, React Admin, Puppeteer, Node-Cron, AWS EC2/S3/RDS Aurora)
-  3. **E-Visa & E-Passport Services** | Travel & Government Platform (Next.js, Node.js, MySQL, Formik, Yup, Stripe, AWS CloudFront)
-  4. **Media Pad** | News & Content Aggregator (React.js, Node.js, Twilio SMS, WCAG 2.1 AA Compliance)
+- **Technical Skills**:
+  - Languages, Frontend, Backend, Databases & ORM, Cloud & DevOps, Monitoring & Analytics (Sentry, Microsoft Clarity, Google Search Console), Tools & Integration
+- **Featured Projects**:
+  1. **StreamVault** | Video Streaming & Microservices Platform (`Jun 2026 – Present`)
+  2. **Master Admin Portal** | Centralized Multi-Domain Management Platform (`Jan 2026 – May 2026`)
+  3. **E-Visa & E-Passport Services** | Travel & Government Platform (`Jan 2022 – Jan 2026`)
+  4. **Media Pad** | News & Content Aggregator (`Aug 2021 – Jan 2022`)
 - **Education**:
-  - B.E. in Computer Science & Engineering – IPS Academy, Indore (2016 – 2020)
-  - Higher Secondary (12th) & Secondary (10th) – State Board, MP (2013 – 2016)
+  - B.E. in Computer Science & Engineering – IPS Academy, Indore (`Aug 2016 – Aug 2020`)
+  - Higher Secondary (12th) & Secondary (10th) – State Board, MP (`2013 – 2016`)
 
 ---
 
